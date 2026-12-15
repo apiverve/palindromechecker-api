@@ -3,8 +3,8 @@ info:
   title: Palindrome Checker
   description: >-
     Palindrome Checker tests whether a string reads the same forwards and
-    backwards, with options to ignore casing, spacing, and punctuation. It
-    returns the boolean verdict, the normalized text, the reversed comparison
+    backwards, with options to ignore casing, accents, spacing, and punctuation.
+    It returns the boolean verdict, the normalized text, the reversed comparison
     string, and the length of the longest palindromic sequence.
   termsOfService: https://apiverve.com/terms/
   contact:
@@ -52,6 +52,15 @@ paths:
           required: false
           description: 'Ignore punctuation when checking (default: true)'
           example: true
+        - name: ignoreaccents
+          in: query
+          schema:
+            type: boolean
+          required: false
+          description: >-
+            Ignore accents and other diacritics, so é matches e (default: same
+            as ignorecase)
+          example: true
       responses:
         '200':
           description: Successful Response
@@ -82,6 +91,7 @@ paths:
                     ignore_case: true
                     ignore_spaces: true
                     ignore_punctuation: true
+                    ignore_accents: true
                   longest_palindrome_substring: amanaplanacanalpanama
                   longest_palindrome_length: 21
         '401':

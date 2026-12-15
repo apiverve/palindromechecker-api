@@ -18,7 +18,7 @@ def call_palindromechecker_api():
     """
     try:
         # Query parameters
-        params &#x3D; {&#x27;text&#x27;: &#x27;A man a plan a canal Panama&#x27;, &#x27;ignorecase&#x27;: true, &#x27;ignorespaces&#x27;: true, &#x27;ignorepunctuation&#x27;: true}
+        params &#x3D; {&#x27;text&#x27;: &#x27;A man a plan a canal Panama&#x27;, &#x27;ignorecase&#x27;: true, &#x27;ignorespaces&#x27;: true, &#x27;ignorepunctuation&#x27;: true, &#x27;ignoreaccents&#x27;: true}
 
         headers = {
             'x-api-key': API_KEY

@@ -18,6 +18,7 @@ public class BasicExample {
         parameters.put(&quot;ignorecase&quot;, true);
         parameters.put(&quot;ignorespaces&quot;, true);
         parameters.put(&quot;ignorepunctuation&quot;, true);
+        parameters.put(&quot;ignoreaccents&quot;, true);
 
             // Execute the API request
             APIResponse response = client.execute(parameters);

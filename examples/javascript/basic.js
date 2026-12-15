@@ -18,7 +18,8 @@ async function callPalindromeCheckerAPI() {
             text: &#x27;A man a plan a canal Panama&#x27;,
             ignorecase: true,
             ignorespaces: true,
-            ignorepunctuation: true
+            ignorepunctuation: true,
+            ignoreaccents: true
         });
 
     const response = await fetch(`${API_URL}?${params}`, {
