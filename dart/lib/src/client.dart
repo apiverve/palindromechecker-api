@@ -53,6 +53,7 @@ final _formatPatterns = {
 /// * [ignorecase] - Ignore case when checking (default: true)
 /// * [ignorespaces] - Ignore spaces when checking (default: true)
 /// * [ignorepunctuation] - Ignore punctuation when checking (default: true)
+/// * [ignoreaccents] - Ignore accents and other diacritics, so é matches e (default: same as ignorecase)
 class PalindromecheckerClient {
   final String apiKey;
   final String baseUrl;
@@ -64,6 +65,7 @@ class PalindromecheckerClient {
     'ignorecase': ValidationRule(type: 'boolean', required: false),
     'ignorespaces': ValidationRule(type: 'boolean', required: false),
     'ignorepunctuation': ValidationRule(type: 'boolean', required: false),
+    'ignoreaccents': ValidationRule(type: 'boolean', required: false),
   };
 
   PalindromecheckerClient(this.apiKey, {

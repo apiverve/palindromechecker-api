@@ -92,17 +92,20 @@ class PalindromecheckerDataOptions {
   bool? ignoreCase;
   bool? ignoreSpaces;
   bool? ignorePunctuation;
+  bool? ignoreAccents;
 
   PalindromecheckerDataOptions({
     this.ignoreCase,
     this.ignoreSpaces,
     this.ignorePunctuation,
+    this.ignoreAccents,
   });
 
   factory PalindromecheckerDataOptions.fromJson(Map<String, dynamic> json) => PalindromecheckerDataOptions(
       ignoreCase: json['ignore_case'],
       ignoreSpaces: json['ignore_spaces'],
       ignorePunctuation: json['ignore_punctuation'],
+      ignoreAccents: json['ignore_accents'],
     );
 }
 
@@ -111,12 +114,14 @@ class PalindromecheckerRequest {
   bool? ignorecase;
   bool? ignorespaces;
   bool? ignorepunctuation;
+  bool? ignoreaccents;
 
   PalindromecheckerRequest({
     required this.text,
     this.ignorecase,
     this.ignorespaces,
     this.ignorepunctuation,
+    this.ignoreaccents,
   });
 
   Map<String, dynamic> toJson() => {
@@ -124,5 +129,6 @@ class PalindromecheckerRequest {
       if (ignorecase != null) 'ignorecase': ignorecase,
       if (ignorespaces != null) 'ignorespaces': ignorespaces,
       if (ignorepunctuation != null) 'ignorepunctuation': ignorepunctuation,
+      if (ignoreaccents != null) 'ignoreaccents': ignoreaccents,
     };
 }

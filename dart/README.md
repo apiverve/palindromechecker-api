@@ -1,6 +1,6 @@
 # Palindrome Checker API - Dart/Flutter Client
 
-Palindrome Checker tests whether a string reads the same forwards and backwards, with options to ignore casing, spacing, and punctuation. It returns the boolean verdict, the normalized text, the reversed comparison string, and the length of the longest palindromic sequence.
+Palindrome Checker tests whether a string reads the same forwards and backwards, with options to ignore casing, accents, spacing, and punctuation. It returns the boolean verdict, the normalized text, the reversed comparison string, and the length of the longest palindromic sequence.
 
 [![pub package](https://img.shields.io/pub/v/apiverve_palindromechecker.svg)](https://pub.dev/packages/apiverve_palindromechecker)
 [![License: MIT](https://img.shields.io/badge/License-MIT-yellow.svg)](https://opensource.org/licenses/MIT)
@@ -13,7 +13,7 @@ Add this to your `pubspec.yaml`:
 
 ```yaml
 dependencies:
-  apiverve_palindromechecker: ^1.2.7
+  apiverve_palindromechecker: ^1.2.8
 ```
 
 Then run:
@@ -37,7 +37,8 @@ void main() async {
       'text': 'A man a plan a canal Panama',
       'ignorecase': true,
       'ignorespaces': true,
-      'ignorepunctuation': true
+      'ignorepunctuation': true,
+      'ignoreaccents': true
     });
 
     print('Status: ${response.status}');
@@ -63,7 +64,8 @@ void main() async {
     "options": {
       "ignore_case": true,
       "ignore_spaces": true,
-      "ignore_punctuation": true
+      "ignore_punctuation": true,
+      "ignore_accents": true
     },
     "longest_palindrome_substring": "amanaplanacanalpanama",
     "longest_palindrome_length": 21
