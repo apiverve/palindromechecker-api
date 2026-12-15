@@ -15,7 +15,7 @@ use APIVerve\Palindromechecker\Exceptions\ValidationException;
  * @example Basic usage
  * ```php
  * $client = new Client('your_api_key');
- * $response = $client->execute(['text' => 'A man a plan a canal Panama', 'ignorecase' => true, 'ignorespaces' => true, 'ignorepunctuation' => true]);
+ * $response = $client->execute(['text' => 'A man a plan a canal Panama', 'ignorecase' => true, 'ignorespaces' => true, 'ignorepunctuation' => true, 'ignoreaccents' => true]);
  * print_r($response);
  * ```
  *
@@ -37,7 +37,8 @@ class Client
         'text' => ['type' => 'string', 'required' => true, 'maxLength' => 20000],
         'ignorecase' => ['type' => 'boolean', 'required' => false],
         'ignorespaces' => ['type' => 'boolean', 'required' => false],
-        'ignorepunctuation' => ['type' => 'boolean', 'required' => false]
+        'ignorepunctuation' => ['type' => 'boolean', 'required' => false],
+        'ignoreaccents' => ['type' => 'boolean', 'required' => false]
     ];
 
     /**
