@@ -18,7 +18,8 @@ var query = {
   text: "A man a plan a canal Panama",
   ignorecase: true,
   ignorespaces: true,
-  ignorepunctuation: true
+  ignorepunctuation: true,
+  ignoreaccents: true
 };
 
 // Make the API request using callback

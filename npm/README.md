@@ -1,6 +1,6 @@
 # Palindrome Checker API
 
-Palindrome Checker tests whether a string reads the same forwards and backwards, with options to ignore casing, spacing, and punctuation. It returns the boolean verdict, the normalized text, the reversed comparison string, and the length of the longest palindromic sequence.
+Palindrome Checker tests whether a string reads the same forwards and backwards, with options to ignore casing, accents, spacing, and punctuation. It returns the boolean verdict, the normalized text, the reversed comparison string, and the length of the longest palindromic sequence.
 
 [![npm version](https://img.shields.io/npm/v/@apiverve/palindromechecker.svg)](https://www.npmjs.com/package/@apiverve/palindromechecker)
 
@@ -60,7 +60,8 @@ var query = {
   text: "A man a plan a canal Panama",
   ignorecase: true,
   ignorespaces: true,
-  ignorepunctuation: true
+  ignorepunctuation: true,
+  ignoreaccents: true
 };
 
 api.execute(query, function (error, data) {
@@ -83,7 +84,8 @@ var query = {
   text: "A man a plan a canal Panama",
   ignorecase: true,
   ignorespaces: true,
-  ignorepunctuation: true
+  ignorepunctuation: true,
+  ignoreaccents: true
 };
 
 api.execute(query)
@@ -107,7 +109,8 @@ async function makeRequest() {
   text: "A man a plan a canal Panama",
   ignorecase: true,
   ignorespaces: true,
-  ignorepunctuation: true
+  ignorepunctuation: true,
+  ignoreaccents: true
 };
 
     try {
@@ -136,7 +139,8 @@ async function makeRequest() {
     "options": {
       "ignore_case": true,
       "ignore_spaces": true,
-      "ignore_punctuation": true
+      "ignore_punctuation": true,
+      "ignore_accents": true
     },
     "longest_palindrome_substring": "amanaplanacanalpanama",
     "longest_palindrome_length": 21

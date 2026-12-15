@@ -39,6 +39,7 @@ declare module '@apiverve/palindromechecker' {
       ignoreCase:        boolean | null;
       ignoreSpaces:      boolean | null;
       ignorePunctuation: boolean | null;
+      ignoreAccents:     boolean | null;
   }
 
   export default class palindromecheckerWrapper {
