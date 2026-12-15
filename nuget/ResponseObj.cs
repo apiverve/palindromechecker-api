@@ -67,6 +67,9 @@ namespace APIVerve.API.PalindromeChecker
 
         [JsonProperty("ignore_punctuation")]
         public bool? IgnorePunctuation { get; set; }
+
+        [JsonProperty("ignore_accents")]
+        public bool? IgnoreAccents { get; set; }
     }
 
     public partial class Premium

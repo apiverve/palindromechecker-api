@@ -33,5 +33,11 @@ namespace APIVerve.API.PalindromeChecker
         /// </summary>
         [JsonProperty("ignorepunctuation")]
         public bool? Ignorepunctuation { get; set; }
+
+        /// <summary>
+        /// Ignore accents and other diacritics, so é matches e (default: same as ignorecase)
+        /// </summary>
+        [JsonProperty("ignoreaccents")]
+        public bool? Ignoreaccents { get; set; }
     }
 }

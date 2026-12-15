@@ -1,7 +1,7 @@
 Palindrome Checker API
 ============
 
-Palindrome Checker tests whether a string reads the same forwards and backwards, with options to ignore casing, spacing, and punctuation. It returns the boolean verdict, the normalized text, the reversed comparison string, and the length of the longest palindromic sequence.
+Palindrome Checker tests whether a string reads the same forwards and backwards, with options to ignore casing, accents, spacing, and punctuation. It returns the boolean verdict, the normalized text, the reversed comparison string, and the length of the longest palindromic sequence.
 
 
 [![NuGet version](https://img.shields.io/nuget/v/APIVerve.API.PalindromeChecker.svg)](https://www.nuget.org/packages/APIVerve.API.PalindromeChecker)
@@ -63,7 +63,8 @@ class Program
             Text = "A man a plan a canal Panama",
             Ignorecase = true,
             Ignorespaces = true,
-            Ignorepunctuation = true
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         // Make the API call
@@ -130,7 +131,8 @@ public class Example
             Text = "A man a plan a canal Panama",
             Ignorecase = true,
             Ignorespaces = true,
-            Ignorepunctuation = true
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         var response = await apiClient.ExecuteAsync(queryOptions);
@@ -165,7 +167,8 @@ public class Example
             Text = "A man a plan a canal Panama",
             Ignorecase = true,
             Ignorespaces = true,
-            Ignorepunctuation = true
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         var response = apiClient.Execute(queryOptions);
@@ -205,7 +208,8 @@ public class Example
             Text = "A man a plan a canal Panama",
             Ignorecase = true,
             Ignorespaces = true,
-            Ignorepunctuation = true
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         try
@@ -264,7 +268,8 @@ public class Example
             Text = "A man a plan a canal Panama",
             Ignorecase = true,
             Ignorespaces = true,
-            Ignorepunctuation = true
+            Ignorepunctuation = true,
+            Ignoreaccents = true
         };
 
         try
@@ -308,7 +313,8 @@ var queryOptions = new PalindromeCheckerQueryOptions {
     Text = "A man a plan a canal Panama",
     Ignorecase = true,
     Ignorespaces = true,
-    Ignorepunctuation = true
+    Ignorepunctuation = true,
+    Ignoreaccents = true
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -337,7 +343,8 @@ var queryOptions = new PalindromeCheckerQueryOptions {
     Text = "A man a plan a canal Panama",
     Ignorecase = true,
     Ignorespaces = true,
-    Ignorepunctuation = true
+    Ignorepunctuation = true,
+    Ignoreaccents = true
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -358,7 +365,8 @@ var queryOptions = new PalindromeCheckerQueryOptions {
     Text = "A man a plan a canal Panama",
     Ignorecase = true,
     Ignorespaces = true,
-    Ignorepunctuation = true
+    Ignorepunctuation = true,
+    Ignoreaccents = true
 };
 
 var response = await apiClient.ExecuteAsync(queryOptions);
@@ -373,7 +381,8 @@ var queryOptions = new PalindromeCheckerQueryOptions {
     Text = "A man a plan a canal Panama",
     Ignorecase = true,
     Ignorespaces = true,
-    Ignorepunctuation = true
+    Ignorepunctuation = true,
+    Ignoreaccents = true
 };
 
 using (var apiClient = new PalindromeCheckerAPIClient("[YOUR_API_KEY]"))
@@ -401,7 +410,8 @@ using (var apiClient = new PalindromeCheckerAPIClient("[YOUR_API_KEY]"))
     "options": {
       "ignore_case": true,
       "ignore_spaces": true,
-      "ignore_punctuation": true
+      "ignore_punctuation": true,
+      "ignore_accents": true
     },
     "longest_palindrome_substring": "amanaplanacanalpanama",
     "longest_palindrome_length": 21

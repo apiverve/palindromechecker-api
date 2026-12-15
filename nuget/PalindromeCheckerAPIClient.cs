@@ -70,7 +70,8 @@ namespace APIVerve.API.PalindromeChecker
             { "text", new ValidationRule { Type = "string", Required = true, MaxLength = 20000 } },
             { "ignorecase", new ValidationRule { Type = "boolean", Required = false } },
             { "ignorespaces", new ValidationRule { Type = "boolean", Required = false } },
-            { "ignorepunctuation", new ValidationRule { Type = "boolean", Required = false } }
+            { "ignorepunctuation", new ValidationRule { Type = "boolean", Required = false } },
+            { "ignoreaccents", new ValidationRule { Type = "boolean", Required = false } }
         };
 
         /// <summary>Format validation patterns</summary>
