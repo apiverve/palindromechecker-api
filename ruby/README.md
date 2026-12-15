@@ -1,6 +1,6 @@
 # Palindrome Checker API - Ruby Gem
 
-Palindrome Checker tests whether a string reads the same forwards and backwards, with options to ignore casing, spacing, and punctuation. It returns the boolean verdict, the normalized text, the reversed comparison string, and the length of the longest palindromic sequence.
+Palindrome Checker tests whether a string reads the same forwards and backwards, with options to ignore casing, accents, spacing, and punctuation. It returns the boolean verdict, the normalized text, the reversed comparison string, and the length of the longest palindromic sequence.
 
 ## Installation
 
@@ -39,7 +39,8 @@ response = client.execute({
   text: "A man a plan a canal Panama",
   ignorecase: true,
   ignorespaces: true,
-  ignorepunctuation: true
+  ignorepunctuation: true,
+  ignoreaccents: true
 })
 
 # Print the response
@@ -51,7 +52,7 @@ puts response
 
 ```ruby
 begin
-  response = client.execute({ text: "A man a plan a canal Panama", ignorecase: true, ignorespaces: true, ignorepunctuation: true })
+  response = client.execute({ text: "A man a plan a canal Panama", ignorecase: true, ignorespaces: true, ignorepunctuation: true, ignoreaccents: true })
   puts response["data"]
 rescue APIVerve::Palindromechecker::ValidationError => e
   puts "Validation error: #{e.errors.join(', ')}"
@@ -86,7 +87,8 @@ client = APIVerve::Palindromechecker::Client.new(
     "options": {
       "ignore_case": true,
       "ignore_spaces": true,
-      "ignore_punctuation": true
+      "ignore_punctuation": true,
+      "ignore_accents": true
     },
     "longest_palindrome_substring": "amanaplanacanalpanama",
     "longest_palindrome_length": 21

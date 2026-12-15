@@ -10,7 +10,7 @@ module APIVerve
     #
     # @example Basic usage
     #   client = APIVerve::Palindromechecker::Client.new(api_key: "your_api_key")
-    #   response = client.execute({ text: "A man a plan a canal Panama", ignorecase: true, ignorespaces: true, ignorepunctuation: true })
+    #   response = client.execute({ text: "A man a plan a canal Panama", ignorecase: true, ignorespaces: true, ignorepunctuation: true, ignoreaccents: true })
     #   puts response
     #
     # @see https://apiverve.com/marketplace/palindromechecker?utm_source=ruby&utm_medium=referral&utm_content=readme
@@ -19,7 +19,7 @@ module APIVerve
       DEFAULT_TIMEOUT = 30
 
       # Validation rules for parameters
-      VALIDATION_RULES = { 'text' => { type: 'string', required: true, max_length: 20000 }, 'ignorecase' => { type: 'boolean', required: false }, 'ignorespaces' => { type: 'boolean', required: false }, 'ignorepunctuation' => { type: 'boolean', required: false } }
+      VALIDATION_RULES = { 'text' => { type: 'string', required: true, max_length: 20000 }, 'ignorecase' => { type: 'boolean', required: false }, 'ignorespaces' => { type: 'boolean', required: false }, 'ignorepunctuation' => { type: 'boolean', required: false }, 'ignoreaccents' => { type: 'boolean', required: false } }
 
       # Format validation patterns
       FORMAT_PATTERNS = {
